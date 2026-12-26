@@ -2,7 +2,9 @@
 
 Website giúp du khách tìm nơi lưu trú trên địa bàn **tỉnh Vĩnh Long mới** (gồm Vĩnh Long, Bến Tre cũ và Trà Vinh cũ). Người dùng có thể tìm khách sạn, homestay, nhà nghỉ, resort theo vùng, xã/phường, loại hình, hạng sao và giá, xem vị trí trên bản đồ, rồi tạo phiếu đặt phòng.
 
-🔗 **Xem website (bản tĩnh):** https://tontiendat.github.io/CSN-tontiendat-xaydungwebsitehotrotimkiemkhachsan/
+🔗 **Xem website (bản tĩnh):** https://tontiendat.github.io/csn-da24tta-tontiendat-timkiemkhachsan/
+
+📦 **Mã nguồn:** https://github.com/TontienDat/csn-da24tta-tontiendat-timkiemkhachsan
 
 ---
 
@@ -104,7 +106,13 @@ Tên cơ sở dữ liệu: `khachsan_vinhlong`
 ## Cách chạy bản động trên máy (XAMPP)
 
 1. Cài **XAMPP** (bản có PHP 8), mở **XAMPP Control Panel**, bấm **Start** ở dòng **Apache** và **MySQL**.
-2. Chép toàn bộ mã nguồn vào thư mục `C:\xampp\htdocs\khachsan`.
+2. Lấy mã nguồn về thư mục `C:\xampp\htdocs\khachsan` bằng một trong hai cách:
+   - Dùng Git (mở CMD):
+     ```
+     cd C:\xampp\htdocs
+     git clone https://github.com/TontienDat/csn-da24tta-tontiendat-timkiemkhachsan.git khachsan
+     ```
+   - Hoặc trên GitHub bấm **Code → Download ZIP**, giải nén rồi đổi tên thư mục thành `khachsan`.
    Bên trong `khachsan` phải thấy ngay `index.php`, `admin`, `api`, `database`.
 3. Mở http://localhost/phpmyadmin, chọn thẻ **Import**, chọn file
    `C:\xampp\htdocs\khachsan\database\khachsan_vinhlong.sql` rồi bấm **Import**.
@@ -115,6 +123,8 @@ Tên cơ sở dữ liệu: `khachsan_vinhlong`
 | http://localhost/khachsan/ | Xem website, tạo phiếu đặt phòng |
 | http://localhost/khachsan/admin/ | Trang quản trị |
 | http://localhost/phpmyadmin/ | Xem dữ liệu trong MySQL |
+
+> Phải mở đúng http://localhost/khachsan/ thì phiếu mới được lưu vào MySQL. Nếu mở `index.html` trực tiếp hoặc mở link GitHub Pages, website chạy ở bản tĩnh và phiếu chỉ lưu trên trình duyệt.
 
 **Tài khoản quản trị mặc định:** `admin` / `admin123`. Nên đổi mật khẩu ngay sau lần đăng nhập đầu tiên (menu **Đổi mật khẩu**).
 
